@@ -38,7 +38,7 @@ python3 "$MAQS_WAY/schemas/maqs_way_audit.py" all --format text || exit 1
 echo "== 2/4 RED self-test (must fail-then-pass) =="
 python3 "$HERE/negative-red/replay_red.py" --maqs-way "$MAQS_WAY" || exit 1
 echo "== 3/4 pipeline shapes =="
-python3 -c "import json,yaml; json.load(open('$HERE/gaps/open-gaps.template.json')); yaml.safe_load(open('$HERE/gaps/open-gaps.template.yaml')); yaml.safe_load(open('$HERE/github-action/action.yml')); assert 'self-declared' in open('$HERE/evaluator/index.html').read(); print('shapes OK')"
+python3 -c "import json,yaml; json.load(open('$HERE/gaps/open-gaps.template.json')); yaml.safe_load(open('$HERE/gaps/open-gaps.template.yaml')); yaml.safe_load(open('$HERE/github-action/action.yml')); assert 'self-declared' in open('$HERE/evaluator/index.html').read(); print('shapes OK')" || exit 1
 echo "== 4/4 evaluator e2e =="
 MAQS_WAY="$MAQS_WAY" python3 "$HERE/evaluator/e2e.py" || exit 1
 echo "PIPELINE GREEN (green + red wired + evaluator e2e)"

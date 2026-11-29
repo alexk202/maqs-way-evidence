@@ -27,7 +27,7 @@ jobs:
         with:
           python-version: '3.12'
 
-      - run: python3 -m pip install --quiet "jsonschema>=4,<5"
+      - run: python3 -m pip install --quiet "jsonschema>=4,<5" "pyyaml>=6,<7"
 
       - name: Wired pipeline (canon green, red self-test, evaluator e2e)
         run: bash promo/run_all.sh --maqs-way=$GITHUB_WORKSPACE/_maqs_way
