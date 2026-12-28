@@ -9,7 +9,7 @@ Derived packaging. Canon stays in `MAQS_Way/`: `SPEC.md` v0.4.2, `maqs-way-stand
 - `pattern-letta-fail-closed.md` — per-agent roots, default-deny, self-edit guards (client scope).
 
 ## What this is NOT (no tails)
-- NOT executable harness (SPEC §6 Backlog v0.3).
+- NOT executable harness (SPEC §6 Backlog).
 - NOT GitHub Action (Phase 2.1 next, will pin `maqs_way_audit.py all` + `schema_version` check).
 - NOT RFC (Phase 4.3, will reference this folder).
 - No new thresholds invented; no canon rewritten. Audits cited with commit + path; `declared` vs `executed` not conflated.
